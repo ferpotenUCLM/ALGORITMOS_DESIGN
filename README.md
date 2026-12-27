@@ -1,5 +1,7 @@
 # Algoritmos, de 0 a 10
 
+**Abrir la guía: https://ferpotenuclm.github.io/ALGORITMOS_DESIGN/**
+
 Guía interactiva de Diseño de Algoritmos: lecciones desde cero, juegos y animaciones para cada algoritmo, un intérprete de Python en la propia página, vistas 3D y un simulador de exámenes que se corrige solo.
 
 Todo es un único `index.html` sin dependencias ni servidor. El progreso se guarda en el navegador de quien lo usa.
