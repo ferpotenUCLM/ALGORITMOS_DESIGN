@@ -25,3 +25,7 @@ node build.mjs
 | `lab.js` | Quoridor y Breakthrough contra un agente MCTS |
 
 Tipografías incluidas: Bricolage Grotesque, Atkinson Hyperlegible Next y JetBrains Mono, con licencia SIL Open Font 1.1.
+
+## Autoría
+
+Proyecto de [@ferpotenUCLM](https://github.com/ferpotenUCLM), desarrollado con Claude.
